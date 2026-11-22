@@ -38,6 +38,7 @@
   --neutral-700: hsl(33, 6%, 35%);
 
   /* Semantic Variables */
+
   --color-bg: var(--neutral-25);
   --color-text: var(--primary-100);
   --color-heading: var(--primary-100);
