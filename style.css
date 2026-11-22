@@ -1,13 +1,50 @@
-:root {
-  --accent-500: hsl(40 48% 42%);
-
-  --primary-500: hsl(214 57% 11%);
+* {
+  box-sizing: border-box;
 }
 
-h1 {
-  color: var(--primary-500);
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
 }
 
-p {
-  color: var(--primary-500);
+h1,
+h2,
+h3 {
+  color: var(--color-heading);
+}
+
+a {
+  color: var(--color-heading);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+button {
+  background-color: var(--color-accent);
+  color: var(--color-button-text);
+  border: 1px solid var(--color-border);
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--color-surface);
+}
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 24px;
+  border-radius: 12px;
 }
