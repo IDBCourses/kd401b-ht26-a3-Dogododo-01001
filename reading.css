@@ -1,41 +1,38 @@
 :root {
-  /* Primary */
+  /* Reading mode - Atkinson Hyperlegible */
 
-  --primary-100: hsl(219, 47%, 41%);
-  --primary-200: hsl(219, 50%, 52%);
-  --primary-300: hsl(218, 51%, 61%);
-  --primary-400: hsl(218, 51%, 71%);
-  --primary-500: hsl(218, 50%, 80%);
+  /* H1 */
+  --font-h1-family: "Atkinson Hyperlegible", sans-serif;
+  --font-h1-weight: 700;
+  --font-h1-size: 2.5rem;
+  --font-h1-line-height: 1.4;
+  --font-h1-spacing: 0.01em;
 
-  /* Accent */
+  /* H2 */
+  --font-h2-family: "Atkinson Hyperlegible", sans-serif;
+  --font-h2-weight: 700;
+  --font-h2-size: 2rem;
+  --font-h2-line-height: 1.5;
+  --font-h2-spacing: 0;
 
-  --accent-100: hsl(41, 40%, 46%);
-  --accent-200: hsl(41, 42%, 56%);
-  --accent-300: hsl(42, 42%, 65%);
-  --accent-400: hsl(42, 43%, 75%);
-  --accent-500: hsl(41, 42%, 85%);
+  /* H3 */
+  --font-h3-family: "Atkinson Hyperlegible", sans-serif;
+  --font-h3-weight: 700;
+  --font-h3-size: 1.5rem;
+  --font-h3-line-height: 1.5;
+  --font-h3-spacing: 0;
 
-  /* Neutral */
+  /* Body */
+  --font-body-family: "Atkinson Hyperlegible", sans-serif;
+  --font-body-weight: 400;
+  --font-body-size: 1.125rem;
+  --font-body-line-height: 1.8;
+  --font-body-spacing: 0.01em;
 
-  --neutral-100: hsl(37, 7%, 47%);
-  --neutral-200: hsl(36, 6%, 60%);
-  --neutral-300: hsl(34, 6%, 69%);
-  --neutral-400: hsl(30, 4%, 78%);
-  --neutral-500: hsl(30, 3%, 87%);
-
-  /* Semantic Variables */
-
-  --color-bg: hsl(217, 49%, 8%);
-  --color-text: var(--neutral-500);
-  --color-heading: var(--primary-500);
-  --color-accent: var(--accent-200);
-  --color-link: var(--accent-400);
-  --color-border: var(--neutral-100);
-  --color-surface: var(--primary-300);
-  --color-button-text: hsl(217, 49%, 8%);
-  --color-link-hover: hsl(42, 43%, 65%);
-
-  /* Hover */
-
-  --color-accent-hover: hsl(41, 42%, 47%);
+  /* Caption */
+  --font-caption-family: "Atkinson Hyperlegible", sans-serif;
+  --font-caption-weight: 400;
+  --font-caption-size: 1rem;
+  --font-caption-line-height: 1.7;
+  --font-caption-spacing: 0.01em;
 }
