@@ -15,3 +15,17 @@ button.addEventListener("click", () => {
     button.textContent = "Light Mode";
   }
 });
+
+//Reading mode toggle
+const readingLink = document.querySelector("#reading-mode");
+const readingButton = document.querySelector("#reading-toggle");
+
+readingButton.addEventListener("click", () => {
+  const isReading = !readingLink.disabled;
+
+  readingLink.disabled = isReading;
+
+  readingButton.textContent = isReading ? "Reading Mode" : "Normal Mode";
+
+  readingButton.setAttribute("aria-pressed", String(!isReading));
+});
