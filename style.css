@@ -43,7 +43,11 @@
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body-family);
+  font-weight: var(--font-body-weight);
+  font-size: var(--font-body-size);
+  line-height: var(--font-body-line-height);
+  letter-spacing: var(--font-body-spacing);
   background-color: var(--color-bg);
   color: var(--color-text);
   line-height: 1.6;
@@ -52,10 +56,48 @@ body {
     color 0.3s;
 }
 
-h1,
-h2,
-h3 {
+/* H1 */
+
+h1 {
+  font-family: var(--font-h1-family);
+  font-weight: var(--font-h1-weight);
+  font-size: var(--font-h1-size);
+  line-height: var(--font-h1-line-height);
+  letter-spacing: var(--font-h1-spacing);
   color: var(--color-heading);
+}
+
+/* H2 */
+
+h2 {
+  font-family: var(--font-h2-family);
+   font-weight: var(--font-h2-weight);
+  font-size: var(--font-h2-size);
+  line-height: var(--font-h2-line-height);
+  letter-spacing: var(--font-h2-spacing);
+  color: var(--color-heading);
+}
+
+/* H3 */
+
+h3 {
+  font-family: var(--font-h3-family);
+  font-weight: var(--font-h3-weight);
+  font-size: var(--font-h3-size);
+  line-height: var(--font-h3-line-height);
+  letter-spacing: var(--font-h3-spacing);
+  color: var(--color-heading);
+}
+
+
+/* Caption */
+figcaption,
+.caption {
+  font-family: var(--font-caption-family);
+  font-weight: var(--font-caption-weight);
+  font-size: var(--font-caption-size);
+  line-height: var(--font-caption-line-height);
+  letter-spacing: var(--font-caption-spacing);
 }
 
 a {
