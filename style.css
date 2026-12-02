@@ -1,4 +1,43 @@
-* {
+*
+
+:root {
+  /* H1 - Precision */
+  --font-h1-family: "Oswald", sans-serif;
+  --font-h1-weight:700;
+  --font-h1-size: 3rem;
+  --font-h1-line-height: 1.2;
+  --font-h1-spacing: 0.02em;
+
+  /* H2 - Functionality */
+  --font-h2-family: "SF Pro Rounded", "Arial Rounded MT Bold", Arial, sans-serif;
+  --font-h2-weight: 700;
+  --font-h2-size: 2.25rem;
+  --font-h2-line-height: 1.3;
+  --font-h2-spacing: 0;
+
+  /* H3 - Artistic */
+  --font-h3-family: "Cinzel Decorative", Georgia, serif;
+  --font-h3-weight: 700;
+  --font-h3-size: 1.75rem;
+  --font-h3-line-height: 1.4;
+  --font-h3-spacing: 0.02em;
+
+  /* Body */
+  --font-body-family: "SF Pro Rounded", "Arial Rounded MT Bold", Arial, sans-serif;
+  --font-body-weight: 400;
+  --font-body-size: 1rem;
+  --font-body-line-height: 1.7;
+  --font-body-spacing: 0;
+
+  /* Caption */
+  --font-caption-family: "SF Pro Rounded", Arial, sans-serif;
+  --font-caption-weight: 400;
+  --font-caption-size: 0.875rem;
+  --font-caption-line-height: 1.5;
+  --font-caption-spacing: 0.01em;
+}
+
+{
   box-sizing: border-box;
 }
 
