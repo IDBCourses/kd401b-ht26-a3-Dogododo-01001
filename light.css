@@ -47,6 +47,7 @@
   --color-border: var(--neutral-200);
   --color-surface: hsl(0, 0%, 100%);
   --color-button-text: var(--primary-100);
+  --color-link-hover: hsl(41, 40%, 25%);
 
   /* Hover */
 

@@ -127,3 +127,26 @@ button:hover {
   padding: 24px;
   border-radius: 12px;
 }
+
+.form-field input,
+.form-field textarea {
+  padding: 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font: inherit;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-field small {
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+#contact button {
+  align-self: flex-start;
+}
