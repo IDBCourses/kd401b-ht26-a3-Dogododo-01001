@@ -150,3 +150,19 @@ button:hover {
 #contact button {
   align-self: flex-start;
 }
+
+/* When invalid email state */
+
+#error-email {
+  color: #d93025;
+  font-size: 0.75rem;
+  display: none;
+}
+
+.form-field input:invalid:not(:placeholder-shown) {
+  border: 2px solid #d93025;
+}
+
+.form-field input:invalid:not(:placeholder-shown) + #error-email {
+  display: block;
+}
