@@ -1,0 +1,38 @@
+:root {
+  /* Reading mode - Atkinson Hyperlegible */
+
+  /* H1 */
+  --font-h1-family: "Atkinson Hyperlegible", sans-serif;
+  --font-h1-weight: 700;
+  --font-h1-size: 3.25rem;
+  --font-h1-line-height: 1.4;
+  --font-h1-spacing: 0.01em;
+
+  /* H2 */
+  --font-h2-family: "Atkinson Hyperlegible", sans-serif;
+  --font-h2-weight: 700;
+  --font-h2-size: 2rem;
+  --font-h2-line-height: 1.5;
+  --font-h2-spacing: 0;
+
+  /* H3 */
+  --font-h3-family: "Atkinson Hyperlegible", sans-serif;
+  --font-h3-weight: 700;
+  --font-h3-size: 2rem;
+  --font-h3-line-height: 1.5;
+  --font-h3-spacing: 0;
+
+  /* Body */
+  --font-body-family: "Atkinson Hyperlegible", sans-serif;
+  --font-body-weight: 400;
+  --font-body-size: 1.125rem;
+  --font-body-line-height: 1.8;
+  --font-body-spacing: 0.01em;
+
+  /* Caption */
+  --font-caption-family: "Atkinson Hyperlegible", sans-serif;
+  --font-caption-weight: 400;
+  --font-caption-size: 1rem;
+  --font-caption-line-height: 1.7;
+  --font-caption-spacing: 0.01em;
+}

@@ -1,12 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio: [Insert Name Here]</title>
-    <script src="script.js" type="module"></script>
-    <!-- Optional: Link to a CSS file if desired -->
+    <title>Portfolio: Dina Dabbous</title>
+
+    <!-- Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Cinzel+Decorative:wght@400;700&family=Oswald:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet-->
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Color palette-->
+    <link id="palette" rel="stylesheet" href="light.css" />
+
+    <!-- Reading mode typography -->
+    <link id="reading-mode" rel="stylesheet" href="reading.css" disabled />
+
+    <!-- Javascript-->
+    <script src="script.js" type="module"></script>
   </head>
 
   <body>
@@ -19,6 +37,8 @@
           <li><a href=".">Contact</a></li>
         </ul>
       </nav>
+      <button id="theme">Dark Mode</button>
+      <button id="reading-toggle" aria-pressed="false">Reading Mode</button>
     </header>
 
     <main>
@@ -35,6 +55,20 @@
             self-contained and makes sense on its own.
           </p>
         </section>
+        <figure>
+          <img
+            src="https://picsum.photos/seed/portfolion/600/400"
+            alt="Placeholder landscape photograph"
+            width="600"
+            height="400"
+          />
+          <figcaption>An example of a portfolio image caption.</figcaption>
+        </figure>
+
+        <blockquote>
+          "Design is not just what it looks like and feels like. Design is how
+          it works."
+        </blockquote>
         <section>
           <h3>Main Content Section</h3>
           <p>

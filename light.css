@@ -1,0 +1,54 @@
+:root {
+  /* Light mode */
+
+  /* Primary */
+
+  --primary-25: hsl(216, 12%, 92%);
+  --primary-50: hsl(220, 10%, 88%);
+  --primary-100: hsl(219, 47%, 19%);
+  --primary-200: hsl(219, 48%, 17%);
+  --primary-300: hsl(217, 48%, 15%);
+  --primary-400: hsl(218, 48%, 14%);
+  --primary-500: hsl(216, 48%, 11%);
+  --primary-600: hsl(217, 49%, 8%);
+  --primary-700: hsl(218, 47%, 7%);
+
+  /* Accent */
+
+  --accent-25: hsl(40, 55%, 96%);
+  --accent-50: hsl(41, 58%, 94%);
+  --accent-100: hsl(41, 54%, 86%);
+  --accent-200: hsl(41, 53%, 58%);
+  --accent-300: hsl(40, 42%, 52%);
+  --accent-400: hsl(41, 40%, 46%);
+  --accent-500: hsl(41, 39%, 43%);
+  --accent-600: hsl(41, 40%, 35%);
+  --accent-700: hsl(42, 39%, 26%);
+
+  /* Neutral */
+
+  --neutral-25: hsl(40, 27%, 98%);
+  --neutral-50: hsl(36, 29%, 97%);
+  --neutral-100: hsl(38, 22%, 93%);
+  --neutral-200: hsl(35, 23%, 78%);
+  --neutral-300: hsl(34, 15%, 70%);
+  --neutral-400: hsl(36, 10%, 62%);
+  --neutral-500: hsl(36, 9%, 58%);
+  --neutral-600: hsl(37, 7%, 47%);
+  --neutral-700: hsl(33, 6%, 35%);
+
+  /* Semantic Variables */
+
+  --color-bg: var(--neutral-25);
+  --color-text: var(--primary-100);
+  --color-heading: var(--primary-100);
+  --color-accent: var(--accent-200);
+  --color-link: var(--accent-600);
+  --color-border: var(--neutral-200);
+  --color-surface: hsl(0, 0%, 100%);
+  --color-button-text: var(--primary-100);
+
+  /* Hover */
+
+  --color-accent-hover: hsl(41, 53%, 48%);
+}
