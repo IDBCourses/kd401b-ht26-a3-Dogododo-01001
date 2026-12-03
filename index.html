@@ -103,15 +103,19 @@
 
           <div class="form-field">
             <label for="email">Email</label>
+
             <input
               type="email"
               id="email"
               name="email"
               placeholder="your@email.com"
-              aria-describedby="email-help"
+              aria-describedby="error-email"
               required
             />
-            <small id="email-help"> Please enter a valid email address. </small>
+
+            <small id="error-email">
+              Please enter a valid email address.
+            </small>
           </div>
           <div class="form-field">
             <label for="message">Message</label>

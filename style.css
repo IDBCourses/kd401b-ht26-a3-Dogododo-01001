@@ -154,15 +154,15 @@ button:hover {
 /* When invalid email state */
 
 #error-email {
+  display: none;
   color: #d93025;
   font-size: 0.75rem;
-  display: none;
 }
 
 .form-field input:invalid:not(:placeholder-shown) {
   border: 2px solid #d93025;
 }
 
-.form-field input:invalid:not(:placeholder-shown) + #error-email {
+.form-field input:invalid:not(:placeholder-shown) ~ #error-email {
   display: block;
 }
