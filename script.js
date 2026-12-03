@@ -29,3 +29,38 @@ readingButton.addEventListener("click", () => {
 
   readingButton.setAttribute("aria-pressed", String(!isReading));
 });
+
+const projectFilters = document-querySelector("#projects");
+const projects = document.querySelectorAll(".project-card");
+
+projectFilters.addEventListener("change", () => {
+  const selectedCategories = [
+    ...document.querySelectorAll('input[name="category"]:checked')
+  ].map(input => input.value):
+
+  const selectedTools = [
+   ...document.querySelectorAll('input[name="tool"]:checked') 
+  ].map(input => input.value):
+
+  const selectedTypes = [
+    ...document.querySelectorAll('input[name="type"]:checked')
+  ].map(input => input.value);
+
+  projects.forEach(projects => {
+   const categoryMatch =
+    selectedCategories.length === 0 ||
+    selectedCategories.includes(projectFilters.dataset.category):
+
+  const projectTools = projectFilters.dataset.tools.split(" ");
+
+  const toolMatch =
+    selectedTools.length === 0 ||
+    selectedTools.some(tool => projectTools.includes(tool));
+
+  const typeMatch = 
+    selectedTypes.length === 0 ||
+    selectedTypes.includes(project.dataset.type);
+
+  project.hidden = !(categoryMatch && toolMatch && typeMatch);
+  });
+});
