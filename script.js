@@ -1,3 +1,5 @@
+console.log("JavaScript is running!");
+
 const link = document.querySelector("#palette");
 const button = document.querySelector("#theme");
 
@@ -28,4 +30,39 @@ readingButton.addEventListener("click", () => {
   readingButton.textContent = isReading ? "Reading Mode" : "Normal Mode";
 
   readingButton.setAttribute("aria-pressed", String(!isReading));
+});
+
+const projectFilters = document.querySelector("#projects");
+const projects = document.querySelectorAll(".project-card");
+
+projectFilters.addEventListener("change", () => {
+  const selectedCategories = [
+    ...document.querySelectorAll('input[name="category"]:checked'),
+  ].map((input) => input.value);
+
+  const selectedTools = [
+    ...document.querySelectorAll('input[name="tool"]:checked'),
+  ].map((input) => input.value);
+
+  const selectedTypes = [
+    ...document.querySelectorAll('input[name="type"]:checked'),
+  ].map((input) => input.value);
+
+  projects.forEach((project) => {
+    const categoryMatch =
+      selectedCategories.length === 0 ||
+      selectedCategories.includes(project.dataset.category);
+
+    const projectTools = project.dataset.tools.split(" ");
+
+    const toolMatch =
+      selectedTools.length === 0 ||
+      selectedTools.some((tool) => projectTools.includes(tool));
+
+    const typeMatch =
+      selectedTypes.length === 0 ||
+      selectedTypes.includes(project.dataset.type);
+
+    project.hidden = !(categoryMatch && toolMatch && typeMatch);
+  });
 });

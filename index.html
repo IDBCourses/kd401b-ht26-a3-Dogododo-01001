@@ -84,6 +84,153 @@
           <p>Comment 1: Great post!</p>
         </section>
       </article>
+      <!-- Contact Form -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Have a question or want to work together? Send me a message!</p>
+
+        <form action="https://formspree.io/f/mvkrpojg" method="POST">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="your@email.com"
+              aria-describedby="error-email"
+              required
+            />
+
+            <small id="error-email">
+              Please enter a valid email address.
+            </small>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Write your message here..."
+              rows="5"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit">Send message</button>
+        </form>
+      </section>
+
+      <!-- Project Filter-->
+      <section id="projects">
+        <h2>My Projects</h2>
+
+        <fieldset class="project-filters">
+          <legend>Category</legend>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="category" value="ui-ux" />
+            <span>UI/UX</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="category" value="web-design" />
+            <span> Web Design</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="category" value="modeling" />
+            <span>Modeling</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="category" value="3d-printing" />
+            <span> 3D Printing</span>
+          </label>
+        </fieldset>
+
+        <fieldset class="project-filters">
+          <legend>Tools</legend>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="tool" value="html-css" />
+            <span> HTML/CSS</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="tool" value="javascript" />
+            <span> JavaScript</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="tool" value="figma" />
+            <span>Figma</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="tool" value="fusion" />
+            <span>Fusion</span>
+          </label>
+        </fieldset>
+
+        <fieldset class="project-filters">
+          <legend>Type</legend>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="type" value="individual" />
+            <span>Individual</span>
+          </label>
+
+          <label class="filter-chip">
+            <input type="checkbox" name="type" value="collaborative" />
+            <span>Collaborative</span>
+          </label>
+        </fieldset>
+
+        <!-- Project cards -->
+        <div class="project-grid">
+          <article
+            class="project-card"
+            data-category="web-design"
+            data-tools="html-css javascript"
+            data-type="individual"
+          >
+            <h3>Project One</h3>
+            <p>Working on A and B to get C</p>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="ui-ux"
+            data-tools="figma"
+            data-type="collaborative"
+          >
+            <h3>Project Two</h3>
+            <p>Working on D and E to get F</p>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="3d-printing"
+            data-tools="fusion"
+            data-type="individual"
+          >
+            <h3>Project Three</h3>
+            <p>Working on G and H to get I.</p>
+          </article>
+        </div>
+      </section>
 
       <!-- Optional: Sidebar with related content -->
       <aside>
